@@ -75,8 +75,8 @@ export const useNotifications = () => {
   const showNotification = useCallback((title: string, options?: NotificationOptions) => {
     if ('Notification' in window && Notification.permission === 'granted') {
       new Notification(title, {
-        icon: '/logo.png',
-        badge: '/logo.png',
+        icon: import.meta.env.BASE_URL + 'logo.png',
+        badge: import.meta.env.BASE_URL + 'logo.png',
         ...options
       });
     }

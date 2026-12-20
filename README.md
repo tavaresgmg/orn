@@ -1,77 +1,40 @@
-# ORN - Seu Personal Stylist com IA 👗✨
+# ORN
 
-## 🚀 Sobre o Projeto
+Protótipo de moda criado no **Startup Weekend Goiânia Diversidades 2025**. A ideia é ajudar quem está escolhendo uma roupa a comparar a peça com suas preferências e com o que já tem no armário.
 
-ORN é um aplicativo mobile-first que usa inteligência artificial para recomendar roupas que valorizam o corpo de cada usuária. Desenvolvido para o Startup Weekend Goiânia 2025 - Diversidades.
+[**Abrir a demonstração**](https://tavaresgmg.github.io/orn/) · [Apresentação do evento](PITCH.md) · [Publicação](DEPLOY.md)
 
-### 🎯 Problema que Resolvemos
-- 96% das mulheres se sentem inseguras ao escolher roupas
-- 63% não conhecem sua paleta de cores ideal
-- Compras erradas custam tempo e dinheiro
+<p>
+  <img width="32%" src="docs/images/onboarding.png" alt="Criação de perfil com campos para altura, idade e medidas opcionais">
+  <img width="32%" src="docs/images/analyze.png" alt="Tela para fotografar uma peça ou escolhê-la na galeria">
+  <img width="32%" src="docs/images/kibbe-guide.png" alt="Guia de estilos com exemplos de categorias do método Kibbe">
+</p>
 
-### 💡 Nossa Solução
-- Análise personalizada do tipo de corpo e coloração
-- Recomendações baseadas no método Kibbe
-- Interface intuitiva e inclusiva
-- Análise de peças em tempo real com a câmera
+## Como explorar
 
-## 📱 Acesse Agora!
+Selecione **Já tenho conta** para navegar pelo catálogo e pelo closet de demonstração. Para conhecer a criação do perfil, use **Começar agora**.
 
-🔗 **[https://tavaresgmg.github.io/ORN/](https://tavaresgmg.github.io/ORN/)**
+O projeto está inativo e preserva a experiência apresentada no evento. A [análise de peças](src/pages/Analyze.tsx) simula as recomendações no navegador. As pontuações variam aleatoriamente e não representam uma avaliação real da foto.
 
-Melhor experiência no celular! 📱
+## Execução local
 
-## ✨ Funcionalidades
+Requer Node.js 20 e npm. A interface usa React, TypeScript, Tailwind CSS e Framer Motion.
 
-- **Onboarding Inclusivo**: Coleta de dados sem campo de peso
-- **Análise com IA**: Tire foto de qualquer peça e descubra se combina com você
-- **Recomendações Personalizadas**: Baseadas no seu tipo de corpo e paleta de cores
-- **Guia Método Kibbe**: Aprenda sobre os 10 tipos de corpo feminino
-- **Closet Virtual**: Organize suas peças favoritas
-- **Busca Inteligente**: Encontre peças perfeitas para você
-- **Detalhes do Produto**: Visualize informações completas e análise de compatibilidade
-
-## 🛠️ Tecnologias
-
-- **Frontend**: React + TypeScript + Vite
-- **UI/UX**: Tailwind CSS + Framer Motion
-- **Deploy**: GitHub Pages com CI/CD
-- **PWA**: Suporte offline e instalação mobile
-
-## 🎨 Design System
-
-- **Cores Principais**:
-  - Rosê suave: #E7C8C2
-  - Bege areia claro: #F6F1EC
-  - Marrom bombom: #653201
-
-## 🚀 Como Executar Localmente
-
-```bash
-# Clone o repositório
-git clone https://github.com/tavaresgmg/ORN.git
-
-# Entre na pasta
-cd ORN
-
-# Instale as dependências
-npm install
-
-# Execute o projeto
+```sh
+git clone https://github.com/tavaresgmg/orn.git
+cd orn
+npm ci
 npm run dev
 ```
 
-## 📊 Métricas de Sucesso (MVP)
+Abra o endereço exibido pelo Vite. Para conferir a versão de produção, execute `npm run build` e depois `npm run preview`.
 
-- Onboarding: 70%+ conclusão
-- Engajamento: 8+ min/dia
-- Conversão: 3-5% free→premium
-- Retenção D7: 40%
+## Guia do código
 
-## 🤝 Time
+- [Rotas](src/App.tsx) ligam a apresentação, o perfil, a busca e o closet.
+- [Telas](src/pages/) reúnem os fluxos do protótipo.
+- [Componentes](src/components/) incluem a navegação inferior compartilhada.
 
-Desenvolvido com 💜 para o Startup Weekend Goiânia 2025
+## Licença
 
-## 📄 Licença
-
-Este projeto está sob a licença MIT.
+MIT.

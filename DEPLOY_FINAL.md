@@ -51,8 +51,8 @@ Após o deploy, você receberá uma URL como:
 
 ## 🎯 URLs Importantes
 
-- **Produção**: [sua-url].vercel.app
-- **GitHub**: github.com/[seu-usuario]/ORN
+- **Produção**: https://tavaresgmg.github.io/orn/
+- **GitHub**: github.com/tavaresgmg/orn
 - **QR Generator**: qr-code-generator.com
 
 ## 💡 Dicas para o Pitch

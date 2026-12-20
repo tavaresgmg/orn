@@ -14,8 +14,8 @@ if (fs.existsSync(indexPath)) {
   
   // Fix logo and manifest paths
   content = content
-    .replace(/href="logo\.png"/g, 'href="/ORN/logo.png"')
-    .replace(/href="manifest\.json"/g, 'href="/ORN/manifest.json"');
+    .replace(/href="logo\.png"/g, 'href="/orn/logo.png"')
+    .replace(/href="manifest\.json"/g, 'href="/orn/manifest.json"');
   
   fs.writeFileSync(indexPath, content);
   console.log('✅ Fixed paths in index.html');
@@ -27,11 +27,11 @@ if (fs.existsSync(manifestPath)) {
   let manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   
   // Update paths
-  manifest.scope = '/ORN/';
-  manifest.start_url = '/ORN/';
+  manifest.scope = '/orn/';
+  manifest.start_url = '/orn/';
   manifest.icons = manifest.icons.map(icon => ({
     ...icon,
-    src: '/ORN/logo.png'
+    src: '/orn/logo.png'
   }));
   
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
